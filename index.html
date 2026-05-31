@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Inspired Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- About project: This is an Amazon-inspired landing page mockup featuring a hero section, category highlights, top deals, shopping benefits, newsletter signup, and responsive navigation. Designed for a polished e-commerce homepage experience. -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="brand-group">
+                <div class="brand-logo">Amazon</div>
+                <div class="search-bar">
+                    <input type="search" placeholder="Search Amazon" aria-label="Search Amazon">
+                    <button class="search-button">Search</button>
+                </div>
+            </div>
+            <div class="nav-actions">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#products" class="nav-link">Deals</a></li>
+                    <li><a href="#features" class="nav-link">Why Shop</a></li>
+                    <li><a href="#contact" class="nav-link">Subscribe</a></li>
+                </ul>
+                <button class="theme-toggle" id="themeToggle">🌙</button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-copy">
+            <span class="eyebrow">Your one-stop shop</span>
+            <h1>Discover amazing deals, fast delivery, and trusted brands.</h1>
+            <p>Everyday savings on electronics, fashion, home goods, and more—delivered right to your door.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Shop Deals</button>
+                <button class="btn btn-secondary">See Categories</button>
+            </div>
+            <div class="hero-stats">
+                <div>
+                    <strong>Free delivery</strong>
+                    <span>on eligible orders</span>
+                </div>
+                <div>
+                    <strong>Prime savings</strong>
+                    <span>fast shipping & exclusive offers</span>
+                </div>
+                <div>
+                    <strong>Easy returns</strong>
+                    <span>simple, reliable support</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-display">
+            <article class="hero-card">
+                <span class="card-tag">Best Seller</span>
+                <h2>Echo Dot</h2>
+                <p>Smart speaker with Alexa</p>
+                <strong class="card-price">$29.99</strong>
+            </article>
+            <article class="hero-card card-featured">
+                <span class="card-tag">Limited Time</span>
+                <h2>Amazon Fashion</h2>
+                <p>New arrivals for every season.</p>
+                <button class="btn btn-small">Shop Now</button>
+            </article>
+            <article class="hero-card card-mini">
+                <span class="card-tag">New</span>
+                <h2>Fire TV</h2>
+                <p>Stream in vivid 4K.</p>
+                <strong class="card-price">from $39.99</strong>
+            </article>
+        </div>
+    </section>
+
+    <section class="categories">
+        <div class="section-header">
+            <h2>Shop by category</h2>
+            <p>Browse top categories for the best selection and savings.</p>
+        </div>
+        <div class="category-grid">
+            <div class="category-card">Electronics</div>
+            <div class="category-card">Home & Kitchen</div>
+            <div class="category-card">Fashion</div>
+            <div class="category-card">Beauty</div>
+            <div class="category-card">Toys & Games</div>
+            <div class="category-card">Deals</div>
+        </div>
+    </section>
+
+    <section id="products" class="deals">
+        <div class="section-header">
+            <h2>Today's top deals</h2>
+            <p>Handpicked offers at unbeatable prices.</p>
+        </div>
+        <div class="deals-grid">
+            <article class="deal-card">
+                <span class="deal-tag">Save 35%</span>
+                <h3>Wireless Headphones</h3>
+                <p>Noise cancelling with premium sound.</p>
+                <strong>$119.99</strong>
+            </article>
+            <article class="deal-card">
+                <span class="deal-tag">Best Value</span>
+                <h3>Smart Home Kit</h3>
+                <p>Voice control your lights and devices.</p>
+                <strong>$89.99</strong>
+            </article>
+            <article class="deal-card">
+                <span class="deal-tag">Hot Pick</span>
+                <h3>Fitness Tracker</h3>
+                <p>Monitor workouts, sleep, and more.</p>
+                <strong>$49.99</strong>
+            </article>
+            <article class="deal-card">
+                <span class="deal-tag">Limited</span>
+                <h3>Coffee Machine</h3>
+                <p>Brew fresh coffee in minutes.</p>
+                <strong>$79.99</strong>
+            </article>
+        </div>
+    </section>
+
+    <section id="features" class="feature-panels">
+        <div class="section-header">
+            <h2>Why shop here?</h2>
+            <p>Experience fast service, secure checkout, and exceptional support.</p>
+        </div>
+        <div class="feature-grid">
+            <div class="feature-box">
+                <h3>Fast delivery</h3>
+                <p>Receive orders quickly with trusted shipping.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Trusted brands</h3>
+                <p>Top-quality items from leading names.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Easy returns</h3>
+                <p>Simple return policies for peace of mind.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Secure checkout</h3>
+                <p>Protect your data with reliable payment security.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="newsletter">
+        <div class="newsletter-content">
+            <h2>Stay in the loop</h2>
+            <p>Subscribe for exclusive deals, new releases, and offers.</p>
+            <form class="newsletter-form" id="contactForm">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div>
+                <h4>Get to know us</h4>
+                <a href="#">About Amazon</a>
+                <a href="#">Careers</a>
+                <a href="#">Press Center</a>
+            </div>
+            <div>
+                <h4>Make money with us</h4>
+                <a href="#">Sell on Amazon</a>
+                <a href="#">Become an Affiliate</a>
+                <a href="#">Advertise</a>
+            </div>
+            <div>
+                <h4>Let us help you</h4>
+                <a href="#">Customer Service</a>
+                <a href="#">Returns</a>
+                <a href="#">Shipping Rates</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Amazon Inspired Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
